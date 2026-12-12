@@ -1,0 +1,5 @@
+/* Вариант 11 «Чуйский тракт»: фото бренда. как №5: первый экран — тракт в вечернем свете, звёзды и луна поверх */
+.hero .bg { background-image: url(../img/photo/chuya-road.webp); background-position: center 60%; }
+.panorama .pbg { background-image: url(../img/photo/chuya-clouds.webp); }
+.hero .bg { background-position: center 75%; filter: saturate(1.05) brightness(.82); }
+.hero .aurora { opacity: .25; } #stars { opacity: .7; }
